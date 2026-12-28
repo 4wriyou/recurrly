@@ -27,7 +27,7 @@ export default function Index() {
         Edit src/app/index.tsx to edit this screen.
       </Text>
       <Link href="/OnBoarding" className="text-accent">
-        Go to Insights
+        Go to OnBoarding
       </Link>
     </SafeAreaView>
   );
