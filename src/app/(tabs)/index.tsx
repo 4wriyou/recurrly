@@ -7,7 +7,6 @@ import { SafeAreaView as RNSafeAreaView } from "react-native-safe-area-context";
 
 const SafeAreaView = styled(RNSafeAreaView);
 //!=================================
-
 export default function Index() {
   return (
     //! OR
@@ -26,6 +25,9 @@ export default function Index() {
       <Text className="text-accent">
         Edit src/app/index.tsx to edit this screen.
       </Text>
+      <Text className="text-5xl font-sans-extrabold">Tes ClassName</Text>
+      <Text className="text-5xl font-sans">Tes ClassName</Text>
+      <Text className="text-5xl font-semibold">Tes ClassName</Text>
       <Link href="/OnBoarding" className="text-accent">
         Go to OnBoarding
       </Link>
